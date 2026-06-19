@@ -145,6 +145,9 @@
   if (hamburger && navLinksContainer) {
     hamburger.addEventListener('click', () => {
       navLinksContainer.classList.toggle('open');
+      if (navbar) {
+        navbar.classList.toggle('menu-open', navLinksContainer.classList.contains('open'));
+      }
       const spans = hamburger.querySelectorAll('span');
       spans[0].style.transform = navLinksContainer.classList.contains('open') ? 'rotate(45deg) translate(5px, 5px)' : '';
       spans[1].style.opacity = navLinksContainer.classList.contains('open') ? '0' : '1';
@@ -155,6 +158,9 @@
     navLinksContainer.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => {
         navLinksContainer.classList.remove('open');
+        if (navbar) {
+          navbar.classList.remove('menu-open');
+        }
         const spans = hamburger.querySelectorAll('span');
         spans.forEach(s => { s.style.transform = ''; s.style.opacity = '1'; });
       });
