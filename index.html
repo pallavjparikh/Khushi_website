@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dr. Khushi Parikh, MPT in Musculoskeletal Disorders & Sports Physiotherapy. Expert physiotherapy services including sports rehabilitation, manual therapy, pain management, and more. Your Recovery, My Mission." />
+  <meta name="keywords" content="physiotherapist, Dr Khushi Parikh, MPT, sports physiotherapy, musculoskeletal, drkhushi.com, rehabilitation, Canada, manual therapy" />
+  <meta property="og:title" content="Dr. Khushi Parikh | Physiotherapist, Your Recovery, My Mission" />
+  <meta property="og:description" content="Expert physiotherapy for musculoskeletal disorders, sports injuries, and rehabilitation. Book your consultation today." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://drkhushi.com" />
+  <title>Dr. Khushi Parikh | Physiotherapist, Your Recovery, My Mission</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== CUSTOM CURSOR ========== -->
+  <div id="cursor" class="cursor"></div>
+  <div id="cursor-follower" class="cursor-follower"></div>
+
+  <!-- ========== FLOATING PARTICLES ========== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo">
+        <span class="logo-dr">Dr.</span>
+        <span class="logo-name">Khushi Parikh</span>
+        <span class="logo-tag">MPT</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+        <li><a href="#approach" class="nav-link" id="nav-approach">My Approach</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+        <li><a href="#contact" class="nav-btn" id="nav-book-btn">Book Appointment</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-overlay"></div>
+    <div class="hero-particles-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-text" id="hero-text">
+        <div class="hero-badge reveal-up" id="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Accepting New Patients</span>
+        </div>
+        <h1 class="hero-title">
+          <span class="hero-greeting reveal-up" id="hero-greeting">Hello, I'm</span>
+          <span class="hero-name reveal-up" id="hero-name">Dr. Khushi <br/>Parikh</span>
+          <span class="hero-credentials reveal-up" id="hero-credentials">MPT, Musculoskeletal & Sports</span>
+        </h1>
+        <div class="hero-tagline reveal-up" id="hero-tagline">
+          <span class="typewriter" id="typewriter"></span>
+          <span class="typewriter-cursor">|</span>
+        </div>
+        <p class="hero-subtitle reveal-up" id="hero-subtitle">
+          Specialized physiotherapy that blends evidence-based science with a compassionate approach, helping you move better, perform stronger, and live pain-free.
+        </p>
+        <div class="hero-ctas reveal-up" id="hero-ctas">
+          <a href="#contact" class="btn btn-primary" id="hero-book-btn">
+            <span>Book a Consultation</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#services" class="btn btn-secondary" id="hero-services-btn">
+            <span>Explore Services</span>
+          </a>
+        </div>
+        <div class="hero-stats reveal-up" id="hero-stats">
+          <div class="stat-item" id="stat-1">
+            <span class="stat-num" data-count="7">0</span><span class="stat-plus">+</span>
+            <span class="stat-label">Services Offered</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" id="stat-2">
+            <span class="stat-num" data-count="100">0</span><span class="stat-plus">%</span>
+            <span class="stat-label">Patient Focused</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item" id="stat-3">
+            <span class="stat-num" data-count="1">0</span><span class="stat-plus"></span>
+            <span class="stat-label">MPT Specialist</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap" id="hero-image-wrap">
+        <!-- Concentric outline rings -->
+        <div class="hero-image-ring ring-1"></div>
+        <div class="hero-image-ring ring-2"></div>
+        <div class="hero-image-ring ring-3"></div>
+
+        <!-- Photo -->
+        <div class="hero-image-placeholder" id="hero-photo">
+          <img src="khushi_hero.png" alt="Dr. Khushi Parikh, Physiotherapist" class="hero-real-photo" />
+        </div>
+
+        <!-- Floating badges — simple bobbing animation -->
+        <div class="hero-float-badge badge-top" id="hero-float-1">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22,4 12,14.01 9,11.01"/></svg>
+          <span>Evidence-Based Care</span>
+        </div>
+        <div class="hero-float-badge badge-bottom" id="hero-float-2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span>Personalized Treatment</span>
+        </div>
+      </div>
+
+
+    </div>
+
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual" id="about-visual">
+          <div class="about-card-main tilt-card" id="about-main-card">
+            <div class="about-img-placeholder">
+            <img src="khushi_about.png" alt="Dr. Khushi Parikh" class="about-real-photo" />
+          </div>
+            <div class="about-card-tag">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              <span>5+ Years in Physiotherapy</span>
+            </div>
+          </div>
+          <div class="about-card-accent tilt-card" id="about-accent-card">
+            <div class="accent-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <p class="accent-title">MPT Certified</p>
+            <p class="accent-sub">Musculoskeletal & Sports</p>
+          </div>
+          <div class="about-card-accent2 tilt-card" id="about-accent2-card">
+            <div class="accent2-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <p class="accent2-title">Patient-First</p>
+            <p class="accent2-sub">Every session. Every time.</p>
+          </div>
+        </div>
+
+        <div class="about-content" id="about-content">
+          <div class="section-label reveal-left">About Me</div>
+          <h2 class="section-title reveal-left">The Physiotherapist <br/><em>Behind the Mission</em></h2>
+          <div class="about-bio reveal-left">
+            <p>
+              I'm <strong>Dr. Khushi Parikh</strong>, a registered physiotherapist with a Master's in Physiotherapy (MPT) specializing in Musculoskeletal Disorders and Sports Rehabilitation. My journey into physiotherapy was driven by a deep passion for human movement and a belief that every person deserves to live without pain or limitation.
+            </p>
+            <p>
+              With a strong foundation in evidence-based practice, I combine advanced clinical techniques, from manual therapy to sports-specific conditioning, to deliver treatments tailored specifically to <em>you</em>. Whether you're recovering from surgery, managing chronic pain, or pushing the limits of athletic performance, I'm here to guide every step of your recovery.
+            </p>
+          </div>
+          <div class="about-credentials reveal-left">
+            <div class="credential-item" id="cred-1">
+              <div class="cred-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              </div>
+              <div>
+                <p class="cred-title">Master's of Physiotherapy (MPT)</p>
+                <p class="cred-sub">Musculoskeletal Disorders & Sports</p>
+              </div>
+            </div>
+            <div class="credential-item" id="cred-2">
+              <div class="cred-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div>
+                <p class="cred-title">Registered Physiotherapist</p>
+                <p class="cred-sub">Licensed to practice in Canada</p>
+              </div>
+            </div>
+            <div class="credential-item" id="cred-3">
+              <div class="cred-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+              </div>
+              <div>
+                <p class="cred-title">Specialized in Sports & Orthopedics</p>
+                <p class="cred-sub">Athlete rehabilitation & performance recovery</p>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary reveal-left" id="about-cta-btn">
+            <span>Start Your Journey</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section id="services" class="services section">
+    <div class="services-bg-shape"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">What I Offer</div>
+        <h2 class="section-title reveal-up">Comprehensive <em>Physiotherapy</em><br/>Services</h2>
+        <p class="section-subtitle reveal-up">Every treatment is uniquely designed for you because no two bodies, injuries, or recovery paths are the same.</p>
+      </div>
+      <div class="services-grid" id="services-grid">
+        <div class="service-card tilt-card reveal-up" id="service-sports">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M4.93 4.93c4.26 4.26 0 10.61 4.26 14.87M19.07 4.93c-4.26 4.26 0 10.61-4.26 14.87M2 12h20M12 2c2.76 4.26 2.76 15.74 0 20"/></svg>
+          </div>
+          <h3 class="service-title">Sports Injury Rehabilitation</h3>
+          <p class="service-desc">Return to peak performance with sport-specific protocols, biomechanical analysis, and progressive strength programs tailored for athletes of all levels.</p>
+          <div class="service-tags">
+            <span>ACL Recovery</span>
+            <span>Rotator Cuff</span>
+            <span>Shin Splints</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up" id="service-surgical">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3 class="service-title">Post-Surgical Rehabilitation</h3>
+          <p class="service-desc">Structured, phased recovery programs following orthopaedic surgeries to restore strength, mobility, and confidence in movement safely and efficiently.</p>
+          <div class="service-tags">
+            <span>Joint Replacement</span>
+            <span>Spine Surgery</span>
+            <span>Arthroscopy</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up" id="service-manual">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><path d="M18 11V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v0M14 10V4a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v2M10 10.5V6a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2v8l-1.5-1.5a2 2 0 0 0-2.83 2.83L6 19a6 6 0 0 0 6 0 6 6 0 0 0 6-6v-2a2 2 0 0 0-2-2v0a2 2 0 0 0-2 2Z"/></svg>
+          </div>
+          <h3 class="service-title">Manual Therapy & Joint Mobilization</h3>
+          <p class="service-desc">Hands-on techniques including joint mobilization, manipulation, and soft tissue therapy to reduce pain, restore movement, and improve tissue function.</p>
+          <div class="service-tags">
+            <span>Joint Mobilization</span>
+            <span>Soft Tissue</span>
+            <span>Myofascial</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up" id="service-exercise">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><path d="M6.5 6.5h11M6.5 17.5h11M3 12h18M6 8.5V6a.5.5 0 0 1 .5-.5h1A.5.5 0 0 1 8 6v12a.5.5 0 0 1-.5.5h-1A.5.5 0 0 1 6 18v-2.5M16 8.5V6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v12a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5v-2.5"/></svg>
+          </div>
+          <h3 class="service-title">Exercise Therapy & Strength Training</h3>
+          <p class="service-desc">Personalized therapeutic exercise programs designed to rebuild strength, improve endurance, and prevent future injuries through targeted conditioning.</p>
+          <div class="service-tags">
+            <span>Neuromuscular</span>
+            <span>Core Stability</span>
+            <span>Functional</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up" id="service-pain">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </div>
+          <h3 class="service-title">Pain Management</h3>
+          <p class="service-desc">Comprehensive assessment and multimodal treatment strategies for both acute and chronic pain, addressing root causes, not just symptoms.</p>
+          <div class="service-tags">
+            <span>Chronic Pain</span>
+            <span>Acute Injuries</span>
+            <span>Neurological</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up" id="service-posture">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8">
+              <circle cx="12" cy="4" r="2"/>
+              <path d="M12 6v8M8 10h8M9 22V14h6v8"/>
+            </svg>
+          </div>
+          <h3 class="service-title">Posture Correction & Ergonomics</h3>
+          <p class="service-desc">Postural analysis, workplace ergonomic assessments, and corrective programs to prevent repetitive strain, neck/back pain, and long-term structural issues.</p>
+          <div class="service-tags">
+            <span>Postural Analysis</span>
+            <span>Workplace Health</span>
+            <span>Prevention</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <div class="service-card tilt-card reveal-up service-card-wide" id="service-telehealth">
+          <div class="service-icon-wrap">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="m10 8 5 3-5 3V8Z"/></svg>
+          </div>
+          <h3 class="service-title">Telehealth Consultations</h3>
+          <p class="service-desc">Can't make it in person? Access expert physiotherapy care from the comfort of your home. Virtual assessments, exercise guidance, and follow-up care all online.</p>
+          <div class="service-tags">
+            <span>Virtual Assessment</span>
+            <span>Remote Exercise Programs</span>
+            <span>Follow-Up Care</span>
+            <span>Nationwide Canada</span>
+          </div>
+          <div class="service-arrow">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== APPROACH SECTION ========== -->
+  <section id="approach" class="approach section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">My Philosophy</div>
+        <h2 class="section-title reveal-up">The <em>Dr. Khushi</em> Approach</h2>
+        <p class="section-subtitle reveal-up">A four-step framework built on science, empathy, and commitment to your long-term wellbeing.</p>
+      </div>
+      <div class="approach-timeline" id="approach-timeline">
+        <div class="timeline-line"></div>
+        <div class="approach-step reveal-step" id="step-1">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+            </div>
+            <h3 class="step-title">Comprehensive Assessment</h3>
+            <p class="step-desc">Every patient journey begins with a thorough evaluation, understanding your history, movement patterns, lifestyle, and goals to form a complete clinical picture.</p>
+          </div>
+        </div>
+        <div class="approach-step reveal-step" id="step-2">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+            </div>
+            <h3 class="step-title">Personalized Treatment Plan</h3>
+            <p class="step-desc">Using your assessment findings, I design a unique, evidence-based treatment plan, selecting the most effective combination of manual therapy, exercise, and education.</p>
+          </div>
+        </div>
+        <div class="approach-step reveal-step" id="step-3">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <h3 class="step-title">Active Rehabilitation</h3>
+            <p class="step-desc">Progressive hands-on treatment sessions and therapeutic exercises that build strength, restore function, and address the root cause, not just the symptoms.</p>
+          </div>
+        </div>
+        <div class="approach-step reveal-step" id="step-4">
+          <div class="step-number">04</div>
+          <div class="step-content">
+            <div class="step-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="step-title">Long-Term Prevention</h3>
+            <p class="step-desc">I equip you with the knowledge, movement strategies, and self-management tools to maintain your results and prevent future injuries independently.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== WHY CHOOSE ME ========== -->
+  <section id="why" class="why-section section">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content" id="why-content">
+          <div class="section-label reveal-left">Why Choose Me</div>
+          <h2 class="section-title reveal-left">Care That Goes <br/><em>Beyond the Clinic</em></h2>
+          <div class="why-features">
+            <div class="why-feature reveal-left" id="why-1">
+              <div class="why-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div>
+                <h4>Evidence-Based Practice</h4>
+                <p>Every treatment decision is grounded in the latest physiotherapy research and clinical guidelines.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal-left" id="why-2">
+              <div class="why-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <h4>One-on-One Attention</h4>
+                <p>You'll always receive my full, undivided attention. No rushed appointments, no cookie-cutter treatment.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal-left" id="why-3">
+              <div class="why-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              </div>
+              <div>
+                <h4>Flexible Scheduling</h4>
+                <p>Early morning, evening, and telehealth slots available because your health shouldn't wait.</p>
+              </div>
+            </div>
+            <div class="why-feature reveal-left" id="why-4">
+              <div class="why-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4>Safe & Professional Environment</h4>
+                <p>A clean, welcoming, and professional setting where you feel at ease throughout your recovery journey.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="why-visual reveal-right" id="why-visual">
+          <div class="why-big-card tilt-card">
+            <div class="why-card-icon">
+              <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="1.2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="why-card-title">"Your Recovery,<br/>My Mission"</h3>
+            <p class="why-card-sub">This isn't just a tagline, it's the promise I make to every patient who walks through my door.</p>
+            <div class="why-card-divider"></div>
+            <div class="why-card-badges">
+              <span class="badge">MPT Certified</span>
+              <span class="badge">Evidence-Based</span>
+              <span class="badge">Sports Specialist</span>
+              <span class="badge">Telehealth Available</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact" class="contact section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Get In Touch</div>
+        <h2 class="section-title reveal-up">Start Your <em>Recovery</em> Today</h2>
+        <p class="section-subtitle reveal-up">Fill out the form below and I'll be in touch within 24 hours to schedule your initial consultation.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <div class="contact-info-item" id="contact-email">
+            <div class="contact-info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Email</p>
+              <a href="mailto:khushiparikh9302@outlook.com" class="contact-info-value">khushiparikh9302@outlook.com</a>
+            </div>
+          </div>
+          <div class="contact-info-item" id="contact-location">
+            <div class="contact-info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Location</p>
+              <p class="contact-info-value">Calgary, AB, Canada 🇨🇦<br/>Telehealth Available Nationwide</p>
+            </div>
+          </div>
+          <div class="contact-info-item" id="contact-hours">
+            <div class="contact-info-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <p class="contact-info-label">Available Hours</p>
+              <p class="contact-info-value">Mon – Fri: 8am – 7pm<br/>Sat: 9am – 3pm</p>
+            </div>
+          </div>
+          <div class="contact-social" id="contact-social">
+            <p class="social-label">Follow My Journey</p>
+            <div class="social-links">
+              <a href="#" class="social-link" id="social-instagram" aria-label="Instagram">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+              <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="#" class="social-link" id="social-facebook" aria-label="Facebook">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group" id="form-name-group">
+              <label for="name">Full Name *</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required autocomplete="name" />
+            </div>
+            <div class="form-group" id="form-email-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="john@example.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group" id="form-phone-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (416) 000-0000" autocomplete="tel" />
+            </div>
+            <div class="form-group" id="form-service-group">
+              <label for="service">Service Interested In</label>
+              <select id="service" name="service">
+                <option value="">Select a service...</option>
+                <option value="sports">Sports Injury Rehabilitation</option>
+                <option value="surgical">Post-Surgical Rehabilitation</option>
+                <option value="manual">Manual Therapy</option>
+                <option value="exercise">Exercise Therapy</option>
+                <option value="pain">Pain Management</option>
+                <option value="posture">Posture Correction</option>
+                <option value="telehealth">Telehealth Consultation</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full-width" id="form-message-group">
+            <label for="message">Tell Me About Your Concern *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Briefly describe your injury, pain, or what you're looking to achieve..." required></textarea>
+          </div>
+          <div class="form-footer">
+            <p class="form-disclaimer">* I'll respond within 24 hours. All information is strictly confidential.</p>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+          <div class="form-success" id="form-success">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#0a7c6e" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="16 12 12 8 8 12"/><line x1="12" y1="16" x2="12" y2="8"/></svg>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. I'll be in touch within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-dr">Dr.</span>
+            <span class="logo-name">Khushi Parikh</span>
+          </a>
+          <p class="footer-tagline">Your Recovery, My Mission</p>
+          <p class="footer-desc">MPT, Musculoskeletal Disorders & Sports Physiotherapy. Providing evidence-based, compassionate care across Canada.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#approach">My Approach</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Sports Rehabilitation</a></li>
+            <li><a href="#services">Manual Therapy</a></li>
+            <li><a href="#services">Pain Management</a></li>
+            <li><a href="#services">Exercise Therapy</a></li>
+            <li><a href="#services">Telehealth</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact-col">
+          <h4>Connect</h4>
+          <a href="mailto:khushiparikh9302@outlook.com" class="footer-contact-link">khushiparikh9302@outlook.com</a>
+          <p class="footer-location">Calgary, AB, Canada 🇨🇦</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="footer-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" class="footer-social-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Dr. Khushi Parikh. All rights reserved. | <a href="https://drkhushi.com" target="_blank">drkhushi.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
